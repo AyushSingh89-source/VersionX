@@ -1,0 +1,6 @@
+/build*/
+/out/
+.versionx/
+*.vx-tmp
+.vs/
+.DS_Store
